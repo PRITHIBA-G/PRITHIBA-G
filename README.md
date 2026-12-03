@@ -47,16 +47,6 @@ A communication assistant designed to bridge language and communication barriers
 
 ---
 
-### 🤖 AI-Powered Application Validation System
-
-An AI-assisted platform for application validation, document authentication and regulatory compliance verification.
-
-- OCR-based document information extraction
-- Application verification workflow
-- Role-based access for institutions, scrutiny officers and administrators
-
-`React` `FastAPI` `MongoDB` `OCR`
-
 ---
 
 ### 🎬 AI Movie Recommendation Chatbot
